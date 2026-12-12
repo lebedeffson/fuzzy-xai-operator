@@ -3,7 +3,7 @@
 Theory:
   T(a,b) = max(0, a+b-1)          Lukasiewicz t-norm
   R(a,b) = min(1, 1-a+b)          residuum
-  F(p,h) = min_{w} R(p(w), h(w))  = max(0, 1 - max_w (p(w) - h(w)))
+  F(p,h) = min_{w} R(p(w), h(w))  = 1 - max(0, max_w (p(w) - h(w)))
 
 Composition bound:  F(p,r) >= T(F(p,h), F(h,r)).
 """
@@ -79,10 +79,6 @@ def main() -> None:
     slacks: list[float] = []
     non_sat = 0
     non_sat_equal = 0
-    general_agreement = 0
-    raw_nonnegative = 0
-    common_agreement = 0
-    common_count = 0
     non_sat_criterion = 0
     sat = 0
     sat_equal = 0
@@ -136,6 +132,7 @@ def main() -> None:
         "saturated_share": sat / n_triples,
         "equality_rate_saturated": (sat_equal / sat) if sat else None,
         "equality_rate_non_saturated": (non_sat_equal / non_sat) if non_sat else None,
+        # Historical one-way conditional rate, not an iff check; see common_maximizer_agreement.
         "equality_criterion_agreement": (non_sat_criterion / non_sat_equal) if non_sat_equal else None,
         "general_equality_agreement": general_agreement / n_triples,
         "common_maximizer_cases": common_count,
