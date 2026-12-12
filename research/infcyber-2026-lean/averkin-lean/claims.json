@@ -1,0 +1,216 @@
+{
+  "paper": "explain",
+  "claims": [
+    {
+      "id": "C27",
+      "text": "Треугольная норма Лукасевича коммутативна.",
+      "lean": "Explain.lukT_comm",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C28",
+      "text": "Треугольная норма Лукасевича ассоциативна на [0,1].",
+      "lean": "Explain.lukT_assoc",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C29",
+      "text": "Единица — нейтральный элемент T.",
+      "lean": "Explain.lukT_one",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C30",
+      "text": "Резидуация: T(a,b) ≤ c ⟺ a ≤ (b ⇒ c).",
+      "lean": "Explain.lukT_adj",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C31",
+      "text": "Импликация равна 1 тогда и только тогда, когда a ≤ b.",
+      "lean": "Explain.lukImp_eq_one",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C32",
+      "text": "Транзитивность импликации.",
+      "lean": "Explain.lukImp_trans",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C33",
+      "text": "F не превосходит импликации в любом состоянии.",
+      "lean": "Explain.F_le",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C34",
+      "text": "Поточечная оценка влечёт оценку функционала.",
+      "lean": "Explain.le_F",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C35",
+      "text": "Функционал F лежит в [0,1].",
+      "lean": "Explain.F_mem",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C36",
+      "text": "Оценка достаточности композиции.",
+      "lean": "Explain.F_comp",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C37",
+      "text": "F = 1 тогда и только тогда, когда p ≤ h всюду.",
+      "lean": "Explain.F_eq_one_iff",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C38",
+      "text": "Вырожденное объяснение: p ≡ 0 влечёт F = 1.",
+      "lean": "Explain.F_zero_left",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C39",
+      "text": "Оценка для трёхзвенной цепочки.",
+      "lean": "Explain.F_comp3",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C40",
+      "text": "Взвешенная сумма псевдометрик — псевдометрика.",
+      "lean": "Explain.pseudo_weighted",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C41",
+      "text": "Разрез существует тогда и только тогда, когда покрыты все нарушения.",
+      "lean": "Explain.exists_cut_iff",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C42",
+      "text": "Стоимость покрытия неотрицательна.",
+      "lean": "Explain.cost_nonneg",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C43",
+      "text": "F монотонен по заключению.",
+      "lean": "Explain.F_mono_right",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C44",
+      "text": "Значение дефицита не превосходит максимума.",
+      "lean": "Explain.le_D",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C45",
+      "text": "Максимум дефицита достигается.",
+      "lean": "Explain.exists_D",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C46",
+      "text": "Оценка максимума дефицита сверху.",
+      "lean": "Explain.D_le",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C47",
+      "text": "Функционал достаточности равен min 1 (1 − D).",
+      "lean": "Explain.F_eq_min",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C48",
+      "text": "Дефицит композиции не превосходит суммы дефицитов.",
+      "lean": "Explain.D_add_le",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C49",
+      "text": "Равенство дефицитов равносильно общему максимизатору.",
+      "lean": "Explain.D_eq_iff_common",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C50",
+      "text": "Ненасыщенный режим: равенство тогда и только тогда, когда D(p,r)=D(p,h)+D(h,r).",
+      "lean": "Explain.tight_nonsat",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C51",
+      "text": "Режим насыщения: равенство тогда и только тогда, когда D(p,r)=1.",
+      "lean": "Explain.tight_sat",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C52",
+      "text": "Максимальный дефицит не превосходит единицы.",
+      "lean": "Explain.D_le_one",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C53",
+      "text": "Функционал достаточности равен 1 − max 0 D.",
+      "lean": "Explain.F_eq_one_sub",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C54",
+      "text": "Оценка max 0 (x+y) ≤ max 0 x + max 0 y.",
+      "lean": "Explain.max_zero_add",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C55",
+      "text": "Арифметическое ядро в форме дополнений a = max 0 d.",
+      "lean": "Explain.tight_a",
+      "kind": "theorem",
+      "status": "formalized"
+    },
+    {
+      "id": "C56",
+      "text": "Общее условие равенства без ограничений на знак дефицитов.",
+      "lean": "Explain.comp_eq_iff_general",
+      "kind": "theorem",
+      "status": "formalized"
+    }
+  ],
+  "verification_note": "Source proofs supplied by the author. Independent Lean kernel build not yet run in this environment."
+}

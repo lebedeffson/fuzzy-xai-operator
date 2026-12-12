@@ -1,0 +1,50 @@
+breast_cancer 0.6594370008228203 0.2375
+wine 0.5115521769761754 0.018518518518518517
+iris 0.5798130715534701 0.06666666666666667
+digits 0.16378433136616338 0.0
+{
+  "breast_cancer": {
+    "dataset": "breast_cancer",
+    "n_points": 80,
+    "mean_F": 0.6594370008228203,
+    "median_F": 0.6834357088826978,
+    "share_F_ge_0.8": 0.2375,
+    "insufficient_share": 0.7625,
+    "methods": {
+      "point": {
+        "false_acceptance": 0.36065573770491804,
+        "false_rejection": 0.0,
+        "calls_per_explanation": 1.0
+      },
+      "mc25": {
+        "false_acceptance": 0.0,
+        "false_rejection": 0.0,
+        "calls_per_explanation": 26.0
+      },
+      "mc100": {
+        "false_acceptance": 0.0,
+        "false_rejection": 0.0,
+        "calls_per_explanation": 101.0
+      },
+      "confident": {
+        "false_acceptance": 0.36065573770491804,
+        "false_rejection": 0.0,
+        "calls_per_explanation": 1.0
+      },
+      "stability": {
+        "false_acceptance": 0.7213114754098361,
+        "false_rejection": 0.0,
+        "calls_per_explanation": 101.0
+      },
+      "attribution": {
+        "false_acceptance": 0.5245901639344263,
+        "false_rejection": 0.3157894736842105,
+        "calls_per_explanation": 2.0
+      }
+    }
+  },
+  "wine": {
+    "dataset": "wine",
+    "n_points": 54,
+    "mean_F": 0.5115521769761754,
+    "median_

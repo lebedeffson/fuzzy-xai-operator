@@ -1,0 +1,41 @@
+{
+  "leaky_accuracy_mean": 0.9801474926253688,
+  "leaky_accuracy_std": 0.0020381281390543047,
+  "correct_accuracy_mean": 0.9797966154323863,
+  "correct_accuracy_std": 0.0020705382955500907,
+  "mean_paired_difference": 0.0003508771929824683,
+  "difference_ci95": [
+    -0.0001076023391812902,
+    0.0008093567251462268
+  ],
+  "paired_t_p": 0.16785065605707478,
+  "wilcoxon_p": 0.5,
+  "mcnemar_p": 0.5,
+  "n_repeats": 10,
+  "feature_selection_leakage": {
+    "leaky_fs_accuracy": 0.959633597267505,
+    "correct_fs_accuracy": 0.959633597267505,
+    "difference": 0.0
+  },
+  "noise_leakage_demo": {
+    "leaky_accuracy": 0.65,
+    "correct_accuracy": 0.4125,
+    "inflation": 0.23750000000000004
+  },
+  "sufficiency": {
+    "n_explained_points": 114,
+    "mean_F": 0.5850898685688167,
+    "median_F": 0.5943769921115164,
+    "share_F_ge_0.8": 0.12280701754385964,
+    "share_F_ge_0.95": 0.0,
+    "min_F": 0.25344406045740836,
+    "max_F": 0.9438764756883323
+  },
+  "wine_sufficiency": {
+    "dataset": "wine",
+    "n_explained_points": 36,
+    "mean_F": 0.5376712359323711,
+    "median_F": 0.5435504776370248,
+    "share_F_ge_0.8": 0.05555555555555555
+  }
+}

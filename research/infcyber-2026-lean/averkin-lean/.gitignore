@@ -1,0 +1,17 @@
+.lake/
+.verify/
+lake-setup.log
+*.aux
+*.log
+*.out
+*.pdf
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+sources/
+__pycache__/
+*.pyc
+experiments/pnmlp_study/
+
+!deliverables/*.pdf
+!evidence/*.log

@@ -1,0 +1,15 @@
+{
+  "n_scenarios": 120,
+  "mean_violated_links": 0.5916666666666667,
+  "success_rate": {
+    "exact": 1.0,
+    "local": 1.0,
+    "full": 1.0
+  },
+  "normalized_cost": {
+    "exact": 0.3437890769756294,
+    "local": 0.3556895137584906
+  },
+  "optimality_share": 1.0,
+  "false_accept_violated_check": 0
+}

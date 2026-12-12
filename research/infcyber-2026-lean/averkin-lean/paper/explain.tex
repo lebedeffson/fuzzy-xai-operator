@@ -1,0 +1,263 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}
+\setmonofont{DejaVu Sans Mono}
+\usepackage[english,russian]{babel}
+\usepackage{amsmath,amsthm,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{geometry}
+\geometry{margin=2.3cm}
+\sloppy
+\emergencystretch=3em
+\newcommand{\leanref}[1]{\texttt{[Lean:~#1]}}
+
+\newtheorem{theorem}{Теорема}
+\newtheorem{proposition}[theorem]{Утверждение}
+\newtheorem{corollary}[theorem]{Следствие}
+\newtheorem{definition}[theorem]{Определение}
+\newtheorem{remark}[theorem]{Замечание}
+
+\begin{document}
+\begin{center}
+{\Large\bfseries Формальные утверждения к статье\\
+«Методы обеспечения объяснимости интеллектуальных систем на основе нечётко-логических операторов»}
+\end{center}
+Это математическое приложение к журнальной рукописи, а не её альтернативная редакция. Приведены утверждения для логики Лукасевича, соответствующие исходному коду Lean~4. Для критерия равенства используется конечная непустая область. Реестр содержит 30 деклараций; скрипт проверки выполняет сборку и проверяет зависимости. Экспериментальные результаты относятся к конечным моделям и приведены в журнальной статье и в каталоге \texttt{experiments}. Статус повторной проверки ядром указан в \texttt{CHECK\_REPORT.md}.
+\section{Резидуированная структура на единичном интервале}
+
+\begin{definition}
+Треугольная норма Лукасевича и её резидуум:
+\begin{equation}
+  T(a,b)=\max(0,\,a+b-1),\qquad a\Rightarrow b=\min(1,\,1-a+b).
+\end{equation}
+\end{definition}
+
+\begin{theorem}
+Норма $T$ коммутативна (\leanref{C27}), ассоциативна на $[0,1]$
+(\leanref{C28}), имеет единицу в качестве нейтрального элемента
+(\leanref{C29}), и для $a,b,c\in[0,1]$ выполнена резидуация
+\begin{equation}
+  T(a,b)\le c \iff a\le (b\Rightarrow c)
+  \qquad (\leanref{C30}).
+\end{equation}
+\end{theorem}
+
+Резидуация переводит утверждение о конъюнкции степеней в утверждение об
+импликации и обратно; именно она позволяет проверять достаточность вычислением
+одного значения.
+
+\begin{proposition}
+$a\Rightarrow b=1$ тогда и только тогда, когда $a\le b$
+(\leanref{C31}); импликация транзитивна:
+$T(a\Rightarrow b,\;b\Rightarrow c)\le(a\Rightarrow c)$ (\leanref{C32}).
+\end{proposition}
+
+\section{Функционал достаточности}
+
+Пусть $\Omega$ — конечное непустое множество допустимых состояний,
+$p,h\colon\Omega\to[0,1]$ — нечёткие предикаты.
+
+\begin{definition}
+Функционал семантической достаточности:
+\begin{equation}
+  F(p,h)=\inf_{\omega\in\Omega}\bigl(p(\omega)\Rightarrow h(\omega)\bigr).
+\end{equation}
+\end{definition}
+
+\begin{theorem}
+Для любого состояния $F(p,h)\le p(\omega)\Rightarrow h(\omega)$
+(\leanref{C33}); поточечная нижняя оценка $\theta\le p(\omega)\Rightarrow
+h(\omega)$ влечёт $\theta\le F(p,h)$ (\leanref{C34}); $F(p,h)\in[0,1]$
+(\leanref{C35}).
+\end{theorem}
+
+\begin{theorem}
+$F(p,h)=1$ тогда и только тогда, когда $p(\omega)\le h(\omega)$ при всех
+$\omega$ (\leanref{C37}); $F$ монотонен по заключению: из $h\le h'$ следует
+$F(p,h)\le F(p,h')$ (\leanref{C43}).
+\end{theorem}
+
+\begin{theorem}[Вырожденное объяснение]
+Если $p\equiv0$, то $F(p,h)=1$ для любого $h$ (\leanref{C38}).
+\end{theorem}
+
+Последняя теорема объясняет необходимость порога применимости: невозможное
+объяснение достаточно формально, поэтому одной достаточности недостаточно для
+отличия содержательных объяснений от пустых.
+
+\section{Композиция объяснений}
+
+\begin{theorem}[Оценка композиции]
+Для предикатов $p,h,r$ на общем множестве состояний
+\begin{equation}
+  F(p,r)\ \ge\ T\bigl(F(p,h),\,F(h,r)\bigr)
+  \qquad (\leanref{C36}).
+\end{equation}
+\end{theorem}
+\begin{proof}
+По резидуации $F(p,h)\le(p\Rightarrow h)$ и $F(h,r)\le(h\Rightarrow r)$
+поточечно. Монотонность $T$ даёт
+$T(F(p,h),F(h,r))\le T(p\Rightarrow h,\,h\Rightarrow r)$, а транзитивность
+резидуума ограничивает правую часть величиной $p\Rightarrow r$. Переход к
+нижней грани по $\Omega$ даёт требуемое.
+\end{proof}
+
+\begin{corollary}
+Для трёхзвенной цепочки (\leanref{C39}):
+\[T\bigl(T(F(p,h),F(h,r)),F(r,s)\bigr)\le F(p,s).\]
+\end{corollary}
+
+В логике Лукасевича оценка принимает вид
+$F(p,r)\ge\max\bigl(0,F(p,h)+F(h,r)-1\bigr)$.
+
+\subsection{Уточнённое условие равенства}
+
+Определим максимальный дефицит $D(p,h)=\max_\omega\bigl(p(\omega)-h(\omega)\bigr)$.
+На конечном множестве состояний максимум достигается (\leanref{C45}),
+значение дефицита в любом состоянии не превосходит максимума
+(\leanref{C44}), а оценка максимума сверху даётся утверждением
+(\leanref{C46}). Функционал достаточности выражается через дефицит:
+\begin{equation}
+  F(p,h)=\min\bigl(1,\,1-D(p,h)\bigr)
+  \qquad (\leanref{C47}).
+\end{equation}
+
+\begin{proposition}
+$D(p,r)\le D(p,h)+D(h,r)$ (\leanref{C48}).
+\end{proposition}
+
+\begin{proposition}
+Равенство $D(p,r)=D(p,h)+D(h,r)$ имеет место тогда и только тогда, когда
+существует состояние, в котором достигаются оба максимума (\leanref{C49}):
+\begin{equation}
+  \begin{gathered}
+  D(p,r)=D(p,h)+D(h,r)\iff\exists\,\omega:\\
+  p(\omega)-h(\omega)=D(p,h),\quad h(\omega)-r(\omega)=D(h,r).
+  \end{gathered}
+\end{equation}
+\end{proposition}
+
+\begin{theorem}[Общее условие равенства]
+Для предикатов $p,h,r$ со значениями в $[0,1]$ оценка композиции достигается
+тогда и только тогда, когда выполнено хотя бы одно из двух условий (\leanref{C56}):
+\begin{equation}
+\begin{aligned}
+&\max(0,D_{ph})+\max(0,D_{hr})\le1
+  \ \wedge\ \max(0,D_{pr})=\max(0,D_{ph})+\max(0,D_{hr}),\\
+&\max(0,D_{ph})+\max(0,D_{hr})\ge1
+  \ \wedge\ \max(0,D_{pr})=1,
+\end{aligned}
+\end{equation}
+где $D_{ph}=D(p,h)$ и т.д. Теорема не требует неотрицательности дефицитов.
+\end{theorem}
+
+Вспомогательные утверждения:
+\begin{gather*}D(p,r)\le1\quad\text{(\leanref{C52})},\\ F(p,h)=1-\max(0,D(p,h))\quad\text{(\leanref{C53})},\\ \max(0,x+y)\le\max(0,x)+\max(0,y)\quad\text{(\leanref{C54})}.\end{gather*}
+Арифметическое ядро в форме дополнений приведено в \leanref{C55}.
+
+Ниже приведены частные случаи для неотрицательных дефицитов.
+
+\begin{theorem}[Ненасыщенный режим]
+Если $D(p,h)\ge0$, $D(h,r)\ge0$, $D(p,r)\ge0$ и
+$D(p,h)+D(h,r)<1$, то оценка композиции достигается тогда и только тогда,
+когда
+\begin{equation}
+  D(p,r)=D(p,h)+D(h,r)
+  \qquad (\leanref{C50}).
+\end{equation}
+\end{theorem}
+
+\begin{theorem}[Режим насыщения]
+Если $D(p,h)\ge0$, $D(h,r)\ge0$, $D(p,r)\ge0$, $D(p,r)\le1$ и
+$D(p,h)+D(h,r)\ge1$, то оценка достигается тогда и только тогда, когда
+\begin{equation}
+  D(p,r)=1
+  \qquad (\leanref{C51}).
+\end{equation}
+\end{theorem}
+
+Таким образом, утверждение о достижимости оценки нуждается в оговорке о
+режиме: при насыщении нижняя оценка равна нулю, но достигается только при единичном итоговом дефиците. Совпадение максимизаторов не является необходимым условием в этом режиме.
+
+\section{Согласованность разнородных объяснений}
+
+\begin{definition}
+Неотрицательная функция $d$ называется псевдометрикой, если $d(x,x)=0$,
+$d(x,y)=d(y,x)$ и $d(x,z)\le d(x,y)+d(y,z)$.
+\end{definition}
+
+\begin{theorem}
+Если $d_s$ — псевдометрики и $\beta_s\ge0$, то взвешенная сумма
+\begin{equation}
+  d_E=\sum_s\beta_s d_s
+\end{equation}
+является псевдометрикой (\leanref{C40}).
+\end{theorem}
+
+Следовательно, мера расхождения, по которой принимается или отклоняется
+перенос объяснения между компонентами, ведёт себя как расстояние независимо
+от числа частных мер.
+
+\section{Диагностический разрез}
+
+Пусть $U$ — множество нарушенных условий, $A$ — множество допустимых
+исправлений, $B(a)\subseteq U$ — условия, покрываемые исправлением $a$,
+$c(a)\ge0$ — его стоимость. Диагностическим разрезом называется множество
+$S\subseteq A$, для которого
+\begin{equation}
+  U\subseteq\bigcup_{a\in S}B(a).
+\end{equation}
+
+\begin{theorem}
+Разрез существует тогда и только тогда, когда каждое нарушение покрыто хотя
+бы одним допустимым исправлением (\leanref{C41}); стоимость любого разреза
+неотрицательна при неотрицательных стоимостях исправлений (\leanref{C42}).
+\end{theorem}
+
+Задача «разрез минимальной стоимости» совпадает с взвешенным покрытием
+множеств и потому NP-трудна; в экспериментах сравниваются точная целочисленная
+программа, жадная эвристика, локальная стратегия и полное восстановление.
+
+\section{Соответствие формальных утверждений декларациям Lean}
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Идентификатор & Декларация Lean \\
+\midrule
+C27 & \texttt{Explain.lukT\_comm} \\
+C28 & \texttt{Explain.lukT\_assoc} \\
+C29 & \texttt{Explain.lukT\_one} \\
+C30 & \texttt{Explain.lukT\_adj} \\
+C31 & \texttt{Explain.lukImp\_eq\_one} \\
+C32 & \texttt{Explain.lukImp\_trans} \\
+C33 & \texttt{Explain.F\_le} \\
+C34 & \texttt{Explain.le\_F} \\
+C35 & \texttt{Explain.F\_mem} \\
+C36 & \texttt{Explain.F\_comp} \\
+C37 & \texttt{Explain.F\_eq\_one\_iff} \\
+C38 & \texttt{Explain.F\_zero\_left} \\
+C39 & \texttt{Explain.F\_comp3} \\
+C40 & \texttt{Explain.pseudo\_weighted} \\
+C41 & \texttt{Explain.exists\_cut\_iff} \\
+C42 & \texttt{Explain.cost\_nonneg} \\
+C43 & \texttt{Explain.F\_mono\_right} \\
+C44 & \texttt{Explain.le\_D} \\
+C45 & \texttt{Explain.exists\_D} \\
+C46 & \texttt{Explain.D\_le} \\
+C47 & \texttt{Explain.F\_eq\_min} \\
+C48 & \texttt{Explain.D\_add\_le} \\
+C49 & \texttt{Explain.D\_eq\_iff\_common} \\
+C50 & \texttt{Explain.tight\_nonsat} \\
+C51 & \texttt{Explain.tight\_sat} \\
+C52 & \texttt{Explain.D\_le\_one} \\
+C53 & \texttt{Explain.F\_eq\_one\_sub} \\
+C54 & \texttt{Explain.max\_zero\_add} \\
+C55 & \texttt{Explain.tight\_a} \\
+C56 & \texttt{Explain.comp\_eq\_iff\_general} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\end{document}

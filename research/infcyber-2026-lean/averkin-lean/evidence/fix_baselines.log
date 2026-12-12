@@ -1,0 +1,45 @@
+breast_cancer 0.6689234112411617 0.225
+wine 0.5236352902018586 0.05555555555555555
+iris 0.5798130715534701 0.06666666666666667
+digits 0.16378433136616338 0.0
+{
+  "breast_cancer": {
+    "dataset": "breast_cancer",
+    "grid_size_mean": 8.0,
+    "grid_size_max": 8,
+    "n_grid_insufficient": 62,
+    "n_points": 80,
+    "mean_F": 0.6689234112411617,
+    "median_F": 0.692600970992098,
+    "share_F_ge_0.8": 0.225,
+    "insufficient_share": 0.775,
+    "methods": {
+      "point": {
+        "false_acceptance": 0.3709677419354839,
+        "false_acceptance_count": 23,
+        "false_rejection": 0.0,
+        "sample_budget_including_base": 1.0
+      },
+      "mc25": {
+        "false_acceptance": 0.0,
+        "false_acceptance_count": 0,
+        "false_rejection": 0.0,
+        "sample_budget_including_base": 26.0
+      },
+      "mc100": {
+        "false_acceptance": 0.0,
+        "false_acceptance_count": 0,
+        "false_rejection": 0.0,
+        "sample_budget_including_base": 101.0
+      },
+      "confident": {
+        "false_acceptance": 0.3709677419354839,
+        "false_acceptance_count": 23,
+        "false_rejection": 0.0,
+        "sample_budget_including_base": 1.0
+      },
+      "stability": {
+        "false_acceptance": 0.7580645161290323,
+        "false_acceptance_count": 47,
+        "false_rejection": 0.0,
+        "sample_budget_includi

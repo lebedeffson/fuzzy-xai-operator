@@ -1,0 +1,56 @@
+{
+  "summary": {
+    "n_instances": 120,
+    "optimality_share": {
+      "greedy": 0.4083333333333333,
+      "local": 0.08333333333333333,
+      "full": 0.016666666666666666
+    },
+    "coverage_share": {
+      "greedy": 1.0,
+      "local": 1.0,
+      "full": 1.0
+    },
+    "normalized_cost": {
+      "greedy": 0.40886451816134084,
+      "local": 0.48045189865193133,
+      "full": 1.0
+    },
+    "normalized_cost_ci": {
+      "greedy": [
+        0.37079490627479056,
+        0.44816063067664397
+      ],
+      "local": [
+        0.44017382758960244,
+        0.5222763598320433
+      ]
+    },
+    "mean_runtime_ms": {
+      "exact": 1.9448152916671309,
+      "greedy": 0.045202758332389216,
+      "local": 0.026316883333758295,
+      "full": 0.0019904999999672177
+    },
+    "mean_opt_gap_greedy": 1.076716946710242,
+    "mean_opt_gap_local": 1.3004027411607717
+  },
+  "scalability": {
+    "25": {
+      "greedy_ms": 0.0546148500035315,
+      "mean_ratio_to_exact": 1.0207528319209074
+    },
+    "50": {
+      "greedy_ms": 0.11774290000090559,
+      "mean_ratio_to_exact": 1.0224316582339725
+    },
+    "100": {
+      "greedy_ms": 0.41866835000234914,
+      "mean_ratio_to_exact": null
+    },
+    "200": {
+      "greedy_ms": 1.2602583499955244,
+      "mean_ratio_to_exact": null
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Final deterministic result comparisons: baselines PASS; real_routes PASS; routes PASS; setcover PASS; shap_lime PASS; synthetic PASS; wisconsin PASS (separate run). Timing excluded. Lean kernel NOT RUN.

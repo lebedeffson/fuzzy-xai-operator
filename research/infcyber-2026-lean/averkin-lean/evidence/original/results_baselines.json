@@ -1,0 +1,162 @@
+{
+  "breast_cancer": {
+    "dataset": "breast_cancer",
+    "n_points": 80,
+    "mean_F": 0.6594370008228203,
+    "median_F": 0.6834357088826978,
+    "share_F_ge_0.8": 0.2375,
+    "insufficient_share": 0.7625,
+    "methods": {
+      "point": {
+        "false_acceptance": 0.36065573770491804,
+        "false_rejection": 0.0,
+        "calls_per_explanation": 1.0
+      },
+      "mc25": {
+        "false_acceptance": 0.0,
+        "false_rejection": 0.0,
+        "calls_per_explanation": 26.0
+      },
+      "mc100": {
+        "false_acceptance": 0.0,
+        "false_rejection": 0.0,
+        "calls_per_explanation": 101.0
+      },
+      "confident": {
+        "false_acceptance": 0.36065573770491804,
+        "false_rejection": 0.0,
+        "calls_per_explanation": 1.0
+      },
+      "stability": {
+        "false_acceptance": 0.7213114754098361,
+        "false_rejection": 0.0,
+        "calls_per_explanation": 101.0
+      },
+      "attribution": {
+        "false_acceptance": 0.5245901639344263,
+        "false_rejection": 0.3157894736842105,
+        "calls_per_explanation": 2.0
+      }
+    }
+  },
+  "wine": {
+    "dataset": "wine",
+    "n_points": 54,
+    "mean_F": 0.5115521769761754,
+    "median_F": 0.5137917353157303,
+    "share_F_ge_0.8": 0.018518518518518517,
+    "insufficient_share": 0.9814814814814815,
+    "methods": {
+      "point": {
+        "false_acceptance": 0.05660377358490566,
+        "false_rejection": 0.0,
+        "calls_per_explanation": 1.0
+      },
+      "mc25": {
+        "false_acceptance": 0.0,
+        "false_rejection": 0.0,
+        "calls_per_explanation": 26.0
+      },
+      "mc100": {
+        "false_acceptance": 0.0,
+        "false_rejection": 0.0,
+        "calls_per_explanation": 101.0
+      },
+      "confident": {
+        "false_acceptance": 0.05660377358490566,
+        "false_rejection": 0.0,
+        "calls_per_explanation": 1.0
+      },
+      "stability": {
+        "false_acceptance": 0.6981132075471698,
+        "false_rejection": 0.0,
+        "calls_per_explanation": 101.0
+      },
+      "attribution": {
+        "false_acceptance": 0.16981132075471697,
+        "false_rejection": 0.0,
+        "calls_per_explanation": 2.0
+      }
+    }
+  },
+  "iris": {
+    "dataset": "iris",
+    "n_points": 45,
+    "mean_F": 0.57981307155347,
+    "median_F": 0.5516803795856712,
+    "share_F_ge_0.8": 0.06666666666666667,
+    "insufficient_share": 0.9333333333333333,
+    "methods": {
+      "point": {
+        "false_acceptance": 0.19047619047619047,
+        "false_rejection": 0.0,
+        "calls_per_explanation": 1.0
+      },
+      "mc25": {
+        "false_acceptance": 0.0,
+        "false_rejection": 0.0,
+        "calls_per_explanation": 26.0
+      },
+      "mc100": {
+        "false_acceptance": 0.0,
+        "false_rejection": 0.0,
+        "calls_per_explanation": 101.0
+      },
+      "confident": {
+        "false_acceptance": 0.19047619047619047,
+        "false_rejection": 0.0,
+        "calls_per_explanation": 1.0
+      },
+      "stability": {
+        "false_acceptance": 0.7619047619047619,
+        "false_rejection": 0.0,
+        "calls_per_explanation": 101.0
+      },
+      "attribution": {
+        "false_acceptance": 0.5952380952380952,
+        "false_rejection": 0.0,
+        "calls_per_explanation": 2.0
+      }
+    }
+  },
+  "digits": {
+    "dataset": "digits",
+    "n_points": 80,
+    "mean_F": 0.16378433136616288,
+    "median_F": 0.16061649700868466,
+    "share_F_ge_0.8": 0.0,
+    "insufficient_share": 1.0,
+    "methods": {
+      "point": {
+        "false_acceptance": 0.0,
+        "false_rejection": null,
+        "calls_per_explanation": 1.0
+      },
+      "mc25": {
+        "false_acceptance": 0.0,
+        "false_rejection": null,
+        "calls_per_explanation": 26.0
+      },
+      "mc100": {
+        "false_acceptance": 0.0,
+        "false_rejection": null,
+        "calls_per_explanation": 101.0
+      },
+      "confident": {
+        "false_acceptance": 0.0,
+        "false_rejection": null,
+        "calls_per_explanation": 1.0
+      },
+      "stability": {
+        "false_acceptance": 0.125,
+        "false_rejection": null,
+        "calls_per_explanation": 101.0
+      },
+      "attribution": {
+        "false_acceptance": 1.0,
+        "false_rejection": null,
+        "calls_per_explanation": 2.0
+      }
+    }
+  }
+}

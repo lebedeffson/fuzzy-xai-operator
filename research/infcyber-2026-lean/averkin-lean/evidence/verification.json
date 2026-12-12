@@ -1,0 +1,45 @@
+{
+  "source_archive_integrity": "PASS",
+  "original_experiments": {
+    "synthetic": 0,
+    "shap_lime": 0,
+    "wisconsin": 0,
+    "setcover": 0,
+    "baselines": 0,
+    "real_routes": 0,
+    "routes": 0
+  },
+  "corrected_scripts": [
+    "synthetic",
+    "setcover",
+    "real_routes",
+    "baselines",
+    "wisconsin"
+  ],
+  "lean_source": "present",
+  "lean_kernel_build": "NOT_RUN",
+  "reason": "lean/lake/elan unavailable; network DNS resolution unavailable; no independent successful build log in provided archive",
+  "lean_version": "leanprover/lean4:v4.37.0-rc2",
+  "mathlib_revision": "af23947b0a3c07748b3eb00e6bd76d4069b14a6e",
+  "claims": 30,
+  "python": "3.13.5",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0",
+    "matplotlib": "3.10.8"
+  },
+  "final_experiments_comparison": {
+    "baselines": "PASS",
+    "real_routes": "PASS",
+    "routes": "PASS",
+    "setcover": "PASS",
+    "shap_lime": "PASS",
+    "synthetic": "PASS",
+    "wisconsin": "PASS"
+  },
+  "static_registry": "PASS",
+  "static_no_unfinished_proof_markers": "PASS",
+  "journal_docx_pdf": "rendered_10_pages",
+  "formal_appendix": "compiled_XeLaTeX"
+}

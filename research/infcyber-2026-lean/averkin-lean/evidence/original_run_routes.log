@@ -1,0 +1,52 @@
+{
+  "trapezoid": {
+    "generator": "trapezoid",
+    "n_scenarios": 116,
+    "success_rate": {
+      "exact": 0.9655172413793104,
+      "greedy": 0.9655172413793104,
+      "local": 0.9655172413793104,
+      "full": 1.0
+    },
+    "optimality_share": {
+      "greedy": 1.0,
+      "local": 1.0
+    },
+    "normalized_cost": {
+      "exact": 0.6394810801828734,
+      "greedy": 0.6394810801828734,
+      "local": 0.6394810801828734
+    },
+    "false_accept_local": 0,
+    "false_accept_checks": {
+      "repaired_links": 0,
+      "violated_links": 0,
+      "random_half": 2
+    }
+  },
+  "triangle": {
+    "generator": "triangle",
+    "n_scenarios": 117,
+    "success_rate": {
+      "exact": 0.8803418803418803,
+      "greedy": 0.8803418803418803,
+      "local": 0.8803418803418803,
+      "full": 1.0
+    },
+    "optimality_share": {
+      "greedy": 1.0,
+      "local": 1.0
+    },
+    "normalized_cost": {
+      "exact": 0.6695279648962391,
+      "greedy": 0.6695279648962391,
+      "local": 0.6695279648962391
+    },
+    "false_accept_local": 0,
+    "false_accept_checks": {
+      "repaired_links": 0,
+      "violated_links": 10,
+      "random_half": 7
+    }
+  }
+}

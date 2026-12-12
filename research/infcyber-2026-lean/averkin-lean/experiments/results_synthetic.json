@@ -1,0 +1,45 @@
+{
+  "triples": {
+    "n_triples": 50000,
+    "violations": 0,
+    "equality_rate": 0.46618,
+    "saturated_share": 0.88952,
+    "equality_rate_saturated": 0.5014614623617232,
+    "equality_rate_non_saturated": 0.18211440984793628,
+    "equality_criterion_agreement": 1.0,
+    "general_equality_agreement": 1.0,
+    "common_maximizer_cases": 5524,
+    "common_maximizer_agreement": 1.0,
+    "all_raw_deficits_nonnegative": 50000,
+    "mean_slack": 0.2260255046474158,
+    "median_slack": 0.0048542886294624665,
+    "p95_slack": 1.0,
+    "max_slack": 1.0
+  },
+  "chains": {
+    "2": {
+      "violations": 0,
+      "mean_slack": 0.2284862283021643,
+      "median_slack": 0.0052218115096277495,
+      "p95_slack": 1.0
+    },
+    "3": {
+      "violations": 0,
+      "mean_slack": 0.25828535109349243,
+      "median_slack": 0.00726016439279259,
+      "p95_slack": 1.0
+    },
+    "5": {
+      "violations": 0,
+      "mean_slack": 0.2682210534482995,
+      "median_slack": 0.009155752314300769,
+      "p95_slack": 1.0
+    },
+    "10": {
+      "violations": 0,
+      "mean_slack": 0.25749341519998414,
+      "median_slack": 0.007077232554765334,
+      "p95_slack": 1.0
+    }
+  }
+}

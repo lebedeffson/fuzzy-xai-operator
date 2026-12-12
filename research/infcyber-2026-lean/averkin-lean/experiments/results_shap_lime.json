@@ -1,0 +1,186 @@
+{
+  "breast_cancer": {
+    "dataset": "breast_cancer",
+    "n_points": 25,
+    "model": "RandomForest(200)",
+    "regions": {
+      "up1": {
+        "shap": {
+          "mean_F": 0.0538,
+          "median_F": 0.0,
+          "share_F_ge_0.8": 0.0
+        },
+        "lime": {
+          "mean_F": 0.056600000000000004,
+          "median_F": 0.0,
+          "share_F_ge_0.8": 0.0
+        },
+        "random": {
+          "mean_F": 0.040600000000000004,
+          "median_F": 0.01,
+          "share_F_ge_0.8": 0.0
+        }
+      },
+      "up3": {
+        "shap": {
+          "mean_F": 0.22759999999999997,
+          "median_F": 0.25,
+          "share_F_ge_0.8": 0.0
+        },
+        "lime": {
+          "mean_F": 0.23120000000000002,
+          "median_F": 0.27,
+          "share_F_ge_0.8": 0.0
+        },
+        "random": {
+          "mean_F": 0.1244,
+          "median_F": 0.11,
+          "share_F_ge_0.8": 0.0
+        }
+      },
+      "up5": {
+        "shap": {
+          "mean_F": 0.35700000000000004,
+          "median_F": 0.32,
+          "share_F_ge_0.8": 0.0
+        },
+        "lime": {
+          "mean_F": 0.35440000000000005,
+          "median_F": 0.325,
+          "share_F_ge_0.8": 0.0
+        },
+        "random": {
+          "mean_F": 0.1812,
+          "median_F": 0.12,
+          "share_F_ge_0.8": 0.0
+        }
+      },
+      "sym3": {
+        "shap": {
+          "mean_F": 0.153,
+          "median_F": 0.115,
+          "share_F_ge_0.8": 0.0
+        },
+        "lime": {
+          "mean_F": 0.13419999999999999,
+          "median_F": 0.115,
+          "share_F_ge_0.8": 0.0
+        },
+        "random": {
+          "mean_F": 0.046799999999999994,
+          "median_F": 0.015,
+          "share_F_ge_0.8": 0.0
+        }
+      },
+      "all10": {
+        "shap": {
+          "mean_F": 0.327,
+          "median_F": 0.265,
+          "share_F_ge_0.8": 0.04
+        },
+        "lime": {
+          "mean_F": 0.31379999999999997,
+          "median_F": 0.26,
+          "share_F_ge_0.8": 0.04
+        },
+        "random": {
+          "mean_F": 0.31200000000000006,
+          "median_F": 0.23,
+          "share_F_ge_0.8": 0.04
+        }
+      }
+    }
+  },
+  "wine": {
+    "dataset": "wine",
+    "n_points": 25,
+    "model": "RandomForest(200)",
+    "regions": {
+      "up1": {
+        "shap": {
+          "mean_F": 0.163,
+          "median_F": 0.03,
+          "share_F_ge_0.8": 0.0
+        },
+        "lime": {
+          "mean_F": 0.166,
+          "median_F": 0.035,
+          "share_F_ge_0.8": 0.0
+        },
+        "random": {
+          "mean_F": 0.0326,
+          "median_F": 0.0,
+          "share_F_ge_0.8": 0.0
+        }
+      },
+      "up3": {
+        "shap": {
+          "mean_F": 0.269,
+          "median_F": 0.12,
+          "share_F_ge_0.8": 0.0
+        },
+        "lime": {
+          "mean_F": 0.2618,
+          "median_F": 0.13,
+          "share_F_ge_0.8": 0.0
+        },
+        "random": {
+          "mean_F": 0.133,
+          "median_F": 0.035,
+          "share_F_ge_0.8": 0.0
+        }
+      },
+      "up5": {
+        "shap": {
+          "mean_F": 0.36219999999999997,
+          "median_F": 0.295,
+          "share_F_ge_0.8": 0.08
+        },
+        "lime": {
+          "mean_F": 0.36979999999999996,
+          "median_F": 0.305,
+          "share_F_ge_0.8": 0.08
+        },
+        "random": {
+          "mean_F": 0.2802,
+          "median_F": 0.25,
+          "share_F_ge_0.8": 0.0
+        }
+      },
+      "sym3": {
+        "shap": {
+          "mean_F": 0.0684,
+          "median_F": 0.06,
+          "share_F_ge_0.8": 0.0
+        },
+        "lime": {
+          "mean_F": 0.0626,
+          "median_F": 0.045,
+          "share_F_ge_0.8": 0.0
+        },
+        "random": {
+          "mean_F": 0.0078000000000000005,
+          "median_F": 0.0,
+          "share_F_ge_0.8": 0.0
+        }
+      },
+      "all10": {
+        "shap": {
+          "mean_F": 0.12560000000000002,
+          "median_F": 0.085,
+          "share_F_ge_0.8": 0.0
+        },
+        "lime": {
+          "mean_F": 0.126,
+          "median_F": 0.09,
+          "share_F_ge_0.8": 0.0
+        },
+        "random": {
+          "mean_F": 0.1242,
+          "median_F": 0.105,
+          "share_F_ge_0.8": 0.0
+        }
+      }
+    }
+  }
+}

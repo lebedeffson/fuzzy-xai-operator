@@ -1,0 +1,11 @@
+name = "paper"
+version = "0.1.0"
+defaultTargets = ["Papers"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "af23947b0a3c07748b3eb00e6bd76d4069b14a6e"
+
+[[lean_lib]]
+name = "Papers"

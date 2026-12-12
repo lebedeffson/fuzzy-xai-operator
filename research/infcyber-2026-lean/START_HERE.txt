@@ -1,0 +1,1 @@
+Откройте averkin-lean/README.md и CHECK_REPORT.md. Статья: averkin-lean/deliverables/. Git: git clone Averkin_InfCyber_Lean.git.bundle averkin-lean-git. Lean kernel: NOT RUN in this environment. All 7 Python experiments: PASS.
